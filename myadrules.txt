@@ -119,7 +119,7 @@
 ## 反诈
 /(miit\.gov|mps\.gov|gjfzpt)\.cn$/
 
-# 下面这条是之前机圈很火的盗号 zygisk.apk 病毒请求域名
+# 盗号 zygisk.apk 病毒请求域名
 ||fdkss.sbs^
 
 ## 123网盘启动时dns请求非123网盘域名
@@ -245,7 +245,7 @@
 /xdplt\.com/
 /xdrtc\.com/
 /xinduoad\.com/
-/xxpkg\.c/
+# /xxpkg\.c/
 /ydycdn\./
 /yingt\.fun/
 /yksdks\.c(om|n)/
