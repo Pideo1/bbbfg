@@ -2904,7 +2904,7 @@ iipdigital.usembassy.gov^
 ||nikke-kr.com^
 ||nikke-jp.com^
 ||nikke-en.com^
-||netlify.app^
+@@||netlify.app^
 ||nightswatch.top^
 ||nbyy.tv^
 ||newthuhole.com^
